@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        .menu {
+            font-size: 30px;
+            cursor: pointer;
+            user-select: none;
+        }
+
+        .dropdown {
+            display: none;
+            position: absolute;
+            background: white;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            width: 120px;
+            box-shadow: 0px 2px 6px rgba(0,0,0,0.2);
+        }
+
+        .dropdown a {
+            display: block;
+            padding: 10px;
+            text-decoration: none;
+            color: black;
+        }
+
+        .dropdown a:hover {
+            background: #f2f2f2;
+        }
+    </style>
+
+    <script>
+        function showMenu() {
+            var menu = document.getElementById("menuList");
+            menu.style.display = (menu.style.display === "block") ? "none" : "block";
+        }
+    </script>
+</head>
+<body>
+
+    <!-- Three-Dot Icon -->
+    <div class="menu" onclick="showMenu()">?</div>
+
+    <!-- Dropdown Menu -->
+    <div id="menuList" class="dropdown">
+        <a href="#">Edit</a>
+        <a href="#">Delete</a>
+        <a href="#">Share</a>
+    </div>
+
+</body>
+</html>
